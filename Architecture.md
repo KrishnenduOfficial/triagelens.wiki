@@ -55,4 +55,4 @@ Later synthetic browser checks are recorded in [TASKS.md](https://github.com/Kri
 
 ---
 
-[Wiki home](Home) · [Project README](https://github.com/KrishnenduOfficial/triagelens#readme)
+[Wiki home](https://github.com/KrishnenduOfficial/triagelens/wiki/Home) · [Project README](https://github.com/KrishnenduOfficial/triagelens#readme)

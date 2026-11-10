@@ -186,4 +186,4 @@ python -m pytest -q -x --tb=short tests/test_database_contract.py
 
 ---
 
-[Wiki home](Home) · [Project README](https://github.com/KrishnenduOfficial/triagelens#readme)
+[Wiki home](https://github.com/KrishnenduOfficial/triagelens/wiki/Home) · [Project README](https://github.com/KrishnenduOfficial/triagelens#readme)

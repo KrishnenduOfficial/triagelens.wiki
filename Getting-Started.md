@@ -185,4 +185,4 @@ runs can contact both Groq and configured intelligence services and consume quot
 
 ---
 
-[Wiki home](Home) · [Project README](https://github.com/KrishnenduOfficial/triagelens#readme)
+[Wiki home](https://github.com/KrishnenduOfficial/triagelens/wiki/Home) · [Project README](https://github.com/KrishnenduOfficial/triagelens#readme)

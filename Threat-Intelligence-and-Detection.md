@@ -132,4 +132,4 @@ to the provider under the existing quota and cache rules; it is never automatic.
 Offline adversarial file tests are recorded under T3.5 in [TASKS.md](https://github.com/KrishnenduOfficial/triagelens/blob/main/TASKS.md).
 No detection-quality claim is made.
 
-[Wiki home](Home) · [Project README](https://github.com/KrishnenduOfficial/triagelens#readme)
+[Wiki home](https://github.com/KrishnenduOfficial/triagelens/wiki/Home) · [Project README](https://github.com/KrishnenduOfficial/triagelens#readme)

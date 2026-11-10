@@ -167,4 +167,4 @@ unsupported cases. Run `python scripts/run_rule_fragility.py` offline; this is n
 a measurement of real-world adversary behavior. For definitions, scope and frozen
 cohorts see [architecture](https://github.com/KrishnenduOfficial/triagelens/blob/main/ARCHITECTURE.md) and [evaluation implementation](https://github.com/KrishnenduOfficial/triagelens/blob/main/src/engine/evaluation.py).
 
-[Wiki home](Home) · [Project README](https://github.com/KrishnenduOfficial/triagelens#readme)
+[Wiki home](https://github.com/KrishnenduOfficial/triagelens/wiki/Home) · [Project README](https://github.com/KrishnenduOfficial/triagelens#readme)

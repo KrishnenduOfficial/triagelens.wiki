@@ -30,4 +30,4 @@ The analyst dashboard exposes alert, timeline, intelligence, detection and hunti
 
 ---
 
-[Wiki home](Home) · [Project README](https://github.com/KrishnenduOfficial/triagelens#readme)
+[Wiki home](https://github.com/KrishnenduOfficial/triagelens/wiki/Home) · [Project README](https://github.com/KrishnenduOfficial/triagelens#readme)

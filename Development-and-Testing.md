@@ -28,4 +28,4 @@ and mypy gates currently cover limited scopes; Bandit reports findings and gates
 high-severity results. The badge at the top links to the hosted workflow and its
 current status on GitHub.
 
-[Wiki home](Home) · [Project README](https://github.com/KrishnenduOfficial/triagelens#readme)
+[Wiki home](https://github.com/KrishnenduOfficial/triagelens/wiki/Home) · [Project README](https://github.com/KrishnenduOfficial/triagelens#readme)

@@ -45,4 +45,4 @@ Offline tests cover synthetic files and parser-output fixtures. A separate
 working-set growth after warm-up (batch 25, one parser thread). This does not
 establish real-data accuracy, throughput, or memory ceilings for unusual templates.
 
-[Wiki home](Home) · [Project README](https://github.com/KrishnenduOfficial/triagelens#readme)
+[Wiki home](https://github.com/KrishnenduOfficial/triagelens/wiki/Home) · [Project README](https://github.com/KrishnenduOfficial/triagelens#readme)
